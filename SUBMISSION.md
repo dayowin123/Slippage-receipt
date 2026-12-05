@@ -6,7 +6,7 @@
 Fill these in before submitting:
 - Live app: `https://slippage-receipt.onrender.com`
 - Repo: `https://github.com/dayowin123/Slippage-receipt`
-- Demo video: `https://youtu.be/<id>`
+- Demo video: https://youtu.be/1b8XvFiXFcU
 - X / Telegram handle:
 
 ---

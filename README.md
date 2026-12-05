@@ -2,6 +2,8 @@
 
 **Live app:** https://slippage-receipt.onrender.com
 
+**Demo video (2:51):** https://youtu.be/1b8XvFiXFcU
+
 **An execution-quality report for any Solana wallet.** Paste a wallet address and Slippage Receipt finds its recent DEX swaps. It compares each fill with the **CoinGecko market price at that minute** and prints a receipt: what every swap really cost, the total hidden cost, the worst fills, and plain-language tips on which routes, sizes and tokens cost the most.
 
 > Built for the CoinGecko × Superteam **Long Tail: Trading & Financial Markets** track.
