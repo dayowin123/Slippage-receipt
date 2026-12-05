@@ -4,7 +4,7 @@
 **Deadline:** 15 Dec 2026, 23:59 UTC (= 16 Dec 00:59 WAT)
 
 Fill these in before submitting:
-- Live app: `https://<your-render-service>.onrender.com`
+- Live app: `https://slippage-receipt.onrender.com`
 - Repo: `https://github.com/dayowin123/Slippage-receipt`
 - Demo video: `https://youtu.be/<id>`
 - X / Telegram handle:
