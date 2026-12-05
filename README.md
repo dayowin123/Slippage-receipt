@@ -56,7 +56,7 @@ SCAN_LIMIT=150                # signatures scanned to find them
 DEMO_WALLET=                  # override the demo button
 CROSS_CHECK=1                 # look up recent swaps in CoinGecko's own trade list
 CACHE_DIR=/tmp/slippage-cache
-KEEPALIVE_URL=                # Render sets RENDER_EXTERNAL_URL automatically
+KEEPALIVE_URL=                # off by default so the free instance can sleep (750 free hours a month)
 ```
 
 Keys never go in code or git: `.env` is in `.gitignore`, and only `.env.example` is committed.

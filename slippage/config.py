@@ -62,6 +62,6 @@ def load_settings(dotenv_path: str = ".env") -> Settings:
         scan_limit=max(20, min(_int("SCAN_LIMIT", 150), 1000)),
         demo_wallet=os.getenv("DEMO_WALLET", "").strip(),
         cache_dir=os.getenv("CACHE_DIR", "/tmp/slippage-cache"),
-        keepalive_url=os.getenv("KEEPALIVE_URL") or os.getenv("RENDER_EXTERNAL_URL", ""),
+        keepalive_url=os.getenv("KEEPALIVE_URL", ""),  # off by default: the web app may sleep to save free hours
         cross_check=os.getenv("CROSS_CHECK", "1") not in ("0", "false", "no"),
     )
