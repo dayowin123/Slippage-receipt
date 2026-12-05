@@ -28,7 +28,7 @@ def _int(name: str, default: int) -> int:
 class Settings:
     coingecko_api_key: str = ""
     coingecko_plan: str = "demo"
-    solana_rpc_url: str = "https://api.mainnet-beta.solana.com"
+    solana_rpc_url: str = "https://solana-rpc.publicnode.com"
     max_swaps: int = 20
     scan_limit: int = 150
     demo_wallet: str = ""
@@ -37,13 +37,27 @@ class Settings:
     cross_check: bool = True
 
 
+PUBLIC_MAINNET = "https://api.mainnet-beta.solana.com"
+PUBLICNODE = "https://solana-rpc.publicnode.com"
+
+
+def _rpc_url() -> str:
+    """The Solana Foundation's public endpoint throttles getTransaction hard (and shared cloud
+    IPs like Render's even harder), so the free PublicNode endpoint is the default. A custom
+    SOLANA_RPC_URL (Helius, QuickNode...) is used as given."""
+    url = os.getenv("SOLANA_RPC_URL", "").strip()
+    if not url or url.rstrip("/") == PUBLIC_MAINNET:
+        return PUBLICNODE
+    return url
+
+
 def load_settings(dotenv_path: str = ".env") -> Settings:
     _load_dotenv(dotenv_path)
     plan = os.getenv("COINGECKO_PLAN", "demo").strip().lower()
     return Settings(
         coingecko_api_key=os.getenv("COINGECKO_API_KEY", "").strip(),
         coingecko_plan=plan if plan in ("demo", "pro") else "demo",
-        solana_rpc_url=os.getenv("SOLANA_RPC_URL", "https://api.mainnet-beta.solana.com"),
+        solana_rpc_url=_rpc_url(),
         max_swaps=max(1, min(_int("MAX_SWAPS", 20), 50)),
         scan_limit=max(20, min(_int("SCAN_LIMIT", 150), 1000)),
         demo_wallet=os.getenv("DEMO_WALLET", "").strip(),

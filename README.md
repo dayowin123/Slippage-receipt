@@ -48,7 +48,7 @@ uvicorn slippage.app:app --reload                      # open http://127.0.0.1:8
 COINGECKO_API_KEY=            # Demo or Analyst/Pro key
 COINGECKO_PLAN=demo           # demo -> api.coingecko.com + x-cg-demo-api-key
                               # pro  -> pro-api.coingecko.com + x-cg-pro-api-key
-SOLANA_RPC_URL=https://api.mainnet-beta.solana.com   # a free Helius/QuickNode URL is much faster
+SOLANA_RPC_URL=https://solana-rpc.publicnode.com   # a free Helius/QuickNode URL is much faster
 MAX_SWAPS=20                  # swaps per report (max 50)
 SCAN_LIMIT=150                # signatures scanned to find them
 DEMO_WALLET=                  # override the demo button

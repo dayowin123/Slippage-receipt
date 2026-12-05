@@ -16,7 +16,7 @@ services:
       - key: COINGECKO_PLAN
         value: demo
       - key: SOLANA_RPC_URL
-        value: https://api.mainnet-beta.solana.com
+        value: https://solana-rpc.publicnode.com
       - key: MAX_SWAPS
         value: "20"
       - key: CACHE_DIR

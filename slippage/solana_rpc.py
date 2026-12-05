@@ -24,16 +24,17 @@ class SolanaRPCError(Exception):
 
 class SolanaRPC:
     def __init__(self, url: str, cache_dir: str | None = None, batch_size: int = 4,
-                 pause: float = 1.5, max_tx_version: int = 1,
+                 pause: float = 1.5, max_tx_version: int = 1, concurrency: int = 4,
                  transport: httpx.AsyncBaseTransport | None = None):
         self.url = url
         self.batch_size = max(1, batch_size)
         self.pause = pause
+        self.concurrency = max(1, concurrency)
         self.max_tx_version = max_tx_version
         self.cache_dir = cache_dir
         if cache_dir:
             os.makedirs(cache_dir, exist_ok=True)
-        self._http = httpx.AsyncClient(timeout=45, transport=transport,
+        self._http = httpx.AsyncClient(timeout=20, transport=transport,
                                        headers={"user-agent": "slippage-receipt/1.0"})
         self.calls = 0
         self.unread = 0  # transactions we gave up on because of rate limits
@@ -41,7 +42,7 @@ class SolanaRPC:
     async def close(self) -> None:
         await self._http.aclose()
 
-    async def _post(self, payload: Any, attempts: int = 7) -> Any:
+    async def _post(self, payload: Any, attempts: int = 5) -> Any:
         backoff = 2.0
         for attempt in range(attempts):
             self.calls += 1
@@ -51,12 +52,12 @@ class SolanaRPC:
                 if attempt == attempts - 1:
                     raise SolanaRPCError(f"network error: {exc}") from exc
                 await asyncio.sleep(backoff)
-                backoff = min(backoff * 2, 16)
+                backoff = min(backoff * 2, 8)
                 continue
             if r.status_code == 429 or r.status_code >= 500:
                 log.warning("Solana RPC HTTP %s, backing off %.1fs", r.status_code, backoff)
                 await asyncio.sleep(backoff)
-                backoff = min(backoff * 2, 16)
+                backoff = min(backoff * 2, 8)
                 continue
             if r.status_code != 200:
                 raise SolanaRPCError(f"HTTP {r.status_code}: {r.text[:200]}")
@@ -111,8 +112,29 @@ class SolanaRPC:
         return [sig, {"encoding": "jsonParsed", "commitment": "confirmed",
                       "maxSupportedTransactionVersion": self.max_tx_version}]
 
+    async def _one_tx(self, sig: str, sem: asyncio.Semaphore) -> tuple[str, dict | None, bool]:
+        """Fetch one transaction. Returns (sig, tx, throttled)."""
+        async with sem:
+            try:
+                r = await self._post({"jsonrpc": "2.0", "id": 0, "method": "getTransaction",
+                                      "params": self._tx_params(sig)}, attempts=4)
+            except SolanaRPCError as exc:
+                log.warning("getTransaction %s failed: %s", sig[:12], exc)
+                return sig, None, True
+            err = r.get("error") if isinstance(r, dict) else None
+            if err and err.get("code") == 429:
+                return sig, None, True
+            if err:
+                log.warning("getTransaction %s: %s", sig[:12], err.get("message"))
+                return sig, None, False
+            tx = r.get("result")
+            if tx is not None:
+                self._cache_put(sig, tx)
+            return sig, tx, False
+
     async def transactions(self, sigs: list[str]) -> dict[str, dict | None]:
-        """Fetch parsed transactions for many signatures. Missing ones map to None."""
+        """Fetch parsed transactions for many signatures (a few at a time, in parallel).
+        Missing ones map to None."""
         out: dict[str, dict | None] = {}
         todo = []
         for s in sigs:
@@ -121,40 +143,18 @@ class SolanaRPC:
                 out[s] = cached
             else:
                 todo.append(s)
+        sem = asyncio.Semaphore(self.concurrency)
         backoff = self.pause
-        rounds = 0
-        while todo and rounds < 12:
-            rounds += 1
-            retry: list[str] = []
-            for i in range(0, len(todo), self.batch_size):
-                chunk = todo[i:i + self.batch_size]
-                payload = [{"jsonrpc": "2.0", "id": k, "method": "getTransaction",
-                            "params": self._tx_params(s)} for k, s in enumerate(chunk)]
-                try:
-                    res = await self._post(payload)
-                    if isinstance(res, dict):  # endpoint refused the batch: fall back to one by one
-                        res = [await self._post({**p}) for p in payload]
-                except SolanaRPCError as exc:
-                    log.warning("batch failed, will retry: %s", exc)
-                    retry += chunk
-                    continue
-                by_id = {r.get("id"): r for r in res}
-                for k, s in enumerate(chunk):
-                    r = by_id.get(k) or {}
-                    err = r.get("error")
-                    if err and err.get("code") == 429:
-                        retry.append(s)
-                    elif err and err.get("code") == -32015 and self.max_tx_version < 1:
-                        out[s] = None  # newer tx version than we asked for
-                    elif err:
-                        log.warning("getTransaction %s: %s", s[:12], err.get("message"))
-                        out[s] = None
-                    else:
-                        tx = r.get("result")
-                        out[s] = tx
-                        if tx is not None:
-                            self._cache_put(s, tx)
-                await asyncio.sleep(self.pause)
+        for _ in range(4):
+            if not todo:
+                break
+            results = await asyncio.gather(*(self._one_tx(s, sem) for s in todo))
+            retry = []
+            for sig, tx, throttled in results:
+                if throttled:
+                    retry.append(sig)
+                else:
+                    out[sig] = tx
             if retry:
                 await asyncio.sleep(backoff)
                 backoff = min(backoff * 2, 8)

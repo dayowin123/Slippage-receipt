@@ -33,6 +33,7 @@ STATIC = ROOT / "static"
 SAMPLE = ROOT / "docs" / "sample-report.json"
 # Verified active wallet with recent swaps (see docs/VERIFY.md). Override with DEMO_WALLET.
 DEFAULT_DEMO_WALLET = "DJGTKwa6b6h7wJW7XpyKLHyn51CSMo7G6iA788BYjAgL"
+REPORT_TIMEOUT = 150     # hard cap per report so one slow wallet never blocks the queue
 REPORT_TTL = 300          # seconds a finished report for a wallet is reused
 KEEPALIVE_EVERY = 600     # Render free sleeps after ~15 min idle
 
@@ -106,11 +107,16 @@ async def _run(job_id: str, wallet: str, max_swaps: int) -> None:
     try:
         async with state["lock"]:
             job["status"] = "running"
-            rep = await build_report(wallet, state["cg"], state["rpc"], max_swaps=max_swaps,
-                                     scan_limit=settings.scan_limit, cross_check=settings.cross_check,
-                                     progress=progress)
+            rep = await asyncio.wait_for(
+                build_report(wallet, state["cg"], state["rpc"], max_swaps=max_swaps,
+                             scan_limit=settings.scan_limit, cross_check=settings.cross_check,
+                             progress=progress),
+                timeout=REPORT_TIMEOUT)
         job.update(status="done", report=rep, finished=time.time())
         state["by_wallet"][(wallet, max_swaps)] = job_id
+    except asyncio.TimeoutError:
+        job.update(status="error", error="This wallet took too long to read (the free data plans are "
+                   "rate-limited). Try again in a minute, or try a wallet with fewer transactions.")
     except ReportError as exc:
         job.update(status="error", error=str(exc))
     except Exception as exc:  # report the failure, keep the server alive
@@ -136,7 +142,7 @@ async def start_report(wallet: str = Query(...), max_swaps: int = Query(0)):
         for jid in sorted(state["jobs"], key=lambda k: state["jobs"][k]["created"])[:100]:
             state["jobs"].pop(jid, None)
     jid = uuid.uuid4().hex[:12]
-    state["jobs"][jid] = {"wallet": wallet, "status": "queued", "progress": "Waiting for a free slot…",
+    state["jobs"][jid] = {"wallet": wallet, "status": "queued", "progress": "In line behind another report…",
                           "created": time.time()}
     asyncio.create_task(_run(jid, wallet, n))
     return {"job": jid, "status": "queued"}
