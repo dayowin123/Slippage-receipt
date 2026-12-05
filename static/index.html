@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slippage Receipt: what your Solana swaps really cost</title>
+<meta name="description" content="Paste a Solana wallet. See the hidden cost of each recent DEX swap against CoinGecko market prices.">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="paper" id="paper">
+  <header class="head">
+    <div class="brand">SLIPPAGE RECEIPT</div>
+    <div class="sub">What your Solana swaps really cost, priced against CoinGecko market data</div>
+    <div class="rule"></div>
+  </header>
+
+  <section class="form">
+    <label for="wallet">Wallet address</label>
+    <div class="row">
+      <input id="wallet" placeholder="Paste any Solana wallet address" autocomplete="off" spellcheck="false">
+      <button id="go" class="primary">Print receipt</button>
+    </div>
+    <div class="row small-btns">
+      <button id="demo" class="ghost">Try the demo wallet</button>
+      <button id="sample" class="ghost">Saved demo run (instant)</button>
+      <button id="phantom" class="ghost">Fill from Phantom</button>
+      <button id="solflare" class="ghost">Fill from Solflare</button>
+    </div>
+    <p class="fine">Read-only. Connecting a wallet only copies its public address into the box. Nothing is ever signed or sent.
+      Looks at the last <span id="maxn">20</span> swaps. Building a report takes about a minute on the free CoinGecko Demo plan.</p>
+  </section>
+
+  <section id="status" class="status hidden"></section>
+
+  <section id="result" class="hidden">
+    <div class="rule"></div>
+    <div class="meta" id="meta"></div>
+    <div class="rule"></div>
+
+    <div class="totals" id="totals"></div>
+    <div class="rule"></div>
+
+    <h2>Swaps</h2>
+    <div class="table-wrap">
+      <table id="swaps">
+        <thead><tr>
+          <th>Time (UTC)</th><th>Trade</th><th>Route</th><th class="num">Size</th>
+          <th class="num">Fill price</th><th class="num">Market price</th>
+          <th class="num">Slippage</th><th class="num">Hidden cost</th><th>Flag</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="fine">Tap a row for the exact candle, pool and checks behind it.</p>
+
+    <div class="rule"></div>
+    <h2>What this says</h2>
+    <ul id="tips" class="tips"></ul>
+
+    <div class="rule"></div>
+    <details id="methodbox" open>
+      <summary><h2>How these numbers are made</h2></summary>
+      <ol id="method" class="method"></ol>
+      <div id="notes" class="notes"></div>
+      <div id="usage" class="fine"></div>
+    </details>
+    <div class="rule"></div>
+    <p class="fine">Not financial advice. This measures past execution; it does not trade, predict, or claim profits.</p>
+  </section>
+
+  <footer class="foot">
+    <div class="rule"></div>
+    <a class="cg" href="https://www.coingecko.com" target="_blank" rel="noopener">Data by CoinGecko</a>
+    <span class="fine"> · onchain prices via CoinGecko's GeckoTerminal API · swaps read from Solana RPC</span>
+    <div class="barcode" aria-hidden="true"></div>
+    <div class="thanks">THANK YOU FOR TRADING CAREFULLY</div>
+  </footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

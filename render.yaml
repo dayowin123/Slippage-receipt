@@ -1,0 +1,23 @@
+# Render free tier: one web service. The app pings its own /healthz every 10 minutes
+# (RENDER_EXTERNAL_URL is set by Render automatically) so the free instance stays awake.
+services:
+  - type: web
+    name: slippage-receipt
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn slippage.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: COINGECKO_API_KEY
+        sync: false
+      - key: COINGECKO_PLAN
+        value: demo
+      - key: SOLANA_RPC_URL
+        value: https://api.mainnet-beta.solana.com
+      - key: MAX_SWAPS
+        value: "20"
+      - key: CACHE_DIR
+        value: /tmp/slippage-cache

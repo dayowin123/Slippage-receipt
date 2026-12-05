@@ -1,0 +1,185 @@
+{
+ "pool": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+ "checks": [
+  {
+   "tx": "4UTreVCBLJhjqwurwW63BzYCiguE5Y1safmJvDd9g9Jygq171Nr2sbnQc6LUVuPBRHr8mXkTdDbkz7d1T9JXDESp",
+   "wallet": "8aYuDgUbrn8giS2LPbYZp4YfcGbYhx9nNMqhfnrMc1Tu",
+   "cg_kind": "sell",
+   "cg_from": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "226.155526"
+   ],
+   "cg_to": [
+    "So11111111111111111111111111111111111111112",
+    "0.770293688"
+   ],
+   "cg_volume_usd": "43.678588624350747696521454488167754682157925412486914512585998902353924",
+   "ours": "not a simple swap (0 assets out, 1 in)"
+  },
+  {
+   "tx": "65dCsXWzztYuo96TVkXihnAs8cj27b4pdwd8MCLqdaSyDaQzL23YzUygZwW3t1TRbGA9tbaJatcoHFHSpXx2pPhK",
+   "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+   "cg_kind": "buy",
+   "cg_from": [
+    "So11111111111111111111111111111111111111112",
+    "8.79905982"
+   ],
+   "cg_to": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "2596.109023"
+   ],
+   "cg_volume_usd": "499.14947249655761897778356750821301416540111402491560478",
+   "ours": {
+    "in": [
+     "So11111111111111111111111111111111111111112",
+     8.79905982
+    ],
+    "out": [
+     "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     2596.109023
+    ],
+    "venues": [
+     "Meteora DLMM"
+    ]
+   }
+  },
+  {
+   "tx": "WdHTFqDfa7WmpUxsxHYHjWsTPutd6zREfmDNPYXpwb8a72iTfirRBJpvzehwLJa1UyQRwCLmSEXzrUzNvi3rnee",
+   "wallet": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
+   "cg_kind": "buy",
+   "cg_from": [
+    "So11111111111111111111111111111111111111112",
+    "41.764915496"
+   ],
+   "cg_to": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "12322.484015"
+   ],
+   "cg_volume_usd": "2368.62112824180420866800043737420713778838798497542414536",
+   "ours": {
+    "in": [
+     "So11111111111111111111111111111111111111112",
+     41.764915496
+    ],
+    "out": [
+     "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     12322.484015
+    ],
+    "venues": [
+     "Meteora DLMM"
+    ]
+   }
+  },
+  {
+   "tx": "5UN5mByAXbhpn76RyPKP4NeixHy6dGsVvqs8tE4UEqXKysotpZaaSvbCgP1GfdHEnWyVgXMaahGaSdp3T3r5gvvL",
+   "wallet": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
+   "cg_kind": "buy",
+   "cg_from": [
+    "So11111111111111111111111111111111111111112",
+    "35.820179063"
+   ],
+   "cg_to": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "10568.525727"
+   ],
+   "cg_volume_usd": "2031.47622683810812508473110367589135019167791264187181683",
+   "ours": {
+    "in": [
+     "So11111111111111111111111111111111111111112",
+     35.820179063
+    ],
+    "out": [
+     "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     10568.525727
+    ],
+    "venues": [
+     "Meteora DLMM"
+    ]
+   }
+  },
+  {
+   "tx": "5jW8N2Gxg5q5rY4Du8mCRn7E8pB64Mz3mFpv3wSVbyVrReiHkYquag3SsLPG3trRjuHf7zzaDov878HywJbQZp37",
+   "wallet": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
+   "cg_kind": "buy",
+   "cg_from": [
+    "So11111111111111111111111111111111111111112",
+    "41.764915496"
+   ],
+   "cg_to": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "12322.484015"
+   ],
+   "cg_volume_usd": "2368.62112824180420866800043737420713778838798497542414536",
+   "ours": {
+    "in": [
+     "So11111111111111111111111111111111111111112",
+     41.764925496
+    ],
+    "out": [
+     "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     12322.484015
+    ],
+    "venues": [
+     "Meteora DLMM"
+    ]
+   }
+  },
+  {
+   "tx": "4H78i4JUtsiTBhbKfy3CnHuvF8CHCCQ7wdwiS11feDKnXnQuU43CCH74Br2SXgZ7ssS7ymLDTFF8chDmueco866P",
+   "wallet": "H4arxkST9m8UaASkLxEKrAT7RrfvayBBWV9oYpVkXZDb",
+   "cg_kind": "buy",
+   "cg_from": [
+    "So11111111111111111111111111111111111111112",
+    "1.722838511"
+   ],
+   "cg_to": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "508.313012"
+   ],
+   "cg_volume_usd": "97.735558783970767813279227559742264695996356410580741417",
+   "ours": "not a simple swap (0 assets out, 0 in)"
+  },
+  {
+   "tx": "3bH4w5Ui7tdYMDRiaJAp3fySLxAVF4DDTe3FoGXRGtre1Tae92C52Q2wcLVGbrHiqpf2TucKBpEYMojU5S6MCgAq",
+   "wallet": "C6FoDh43VuGYXPLLoW1XRrerbaasHFiXAEnNcmXbhWPn",
+   "cg_kind": "buy",
+   "cg_from": [
+    "So11111111111111111111111111111111111111112",
+    "1.750669676"
+   ],
+   "cg_to": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "516.524428"
+   ],
+   "cg_volume_usd": "99.28604269636264424932681341742613496580854066572821916",
+   "ours": "not a simple swap (0 assets out, 1 in)"
+  },
+  {
+   "tx": "29zXoKVNEhmJYJ8be1niavokJWTSGqx39u7hzQKYTVjXgYk2VS59jX9cUttLXLiosBXzv6ZXoCF2ekg3911Fc7kR",
+   "wallet": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
+   "cg_kind": "buy",
+   "cg_from": [
+    "So11111111111111111111111111111111111111112",
+    "35.820179063"
+   ],
+   "cg_to": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "10568.525727"
+   ],
+   "cg_volume_usd": "2031.47622683810812508473110367589135019167791264187181683",
+   "ours": {
+    "in": [
+     "So11111111111111111111111111111111111111112",
+     35.820179063
+    ],
+    "out": [
+     "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     10568.525727
+    ],
+    "venues": [
+     "Meteora DLMM"
+    ]
+   }
+  }
+ ]
+}

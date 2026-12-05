@@ -1,0 +1,34 @@
+{
+ "jupiter_sol_to_usdc_swap_and_pay.json": {
+  "wallet": "DJGTKwa6b6h7wJW7XpyKLHyn51CSMo7G6iA788BYjAgL",
+  "signature": "5acFJPF2ynkZh76ZTc9okABBkqzMHGyvjcy8BL7sPL8EQ2eRkjRTh92icn7E6QZ4RMNtPaGpD84JsVY3GhvHUWEq"
+ },
+ "pumpfun_buy.json": {
+  "wallet": "4gM3UnCu9R7QAzEcQuiqEyk9x1uQ9x8gbjnGvRVQ9dbk",
+  "signature": "3XeL4SBtvJXXoHSQbvyPv24DCL67J6NWcFVGgjNBwNSjHTPkrt2j4pVv6sK8F1jfLEDpcPopE1ofNvoNqhx6CFWL"
+ },
+ "pumpfun_sell.json": {
+  "wallet": "4gM3UnCu9R7QAzEcQuiqEyk9x1uQ9x8gbjnGvRVQ9dbk",
+  "signature": "58zH87U8X7dPhWrMGiVnLY37VzbDT21anEBGzXsDUFTN3otimJ7tboWzTg7go7S3BYYX2N2LcdZtCJ4tUt4J2pzp"
+ },
+ "token_to_usdc_with_bot_fees.json": {
+  "wallet": "37kSXZ2qQZJCZHXGtwvxo9qFsSjchJsXVBeLdXTTcJvU",
+  "signature": "3pdkHE9aMbTW7WDJJh6KL8rSs1BgUkUxw6hYBmxEMJuhrkqrzB9XmCxEZh83BPoHPNrQdCZRT3ygH1yEhSvVVEpB"
+ },
+ "jupiter_sol_to_token_new_account.json": {
+  "wallet": "DJGTKwa6b6h7wJW7XpyKLHyn51CSMo7G6iA788BYjAgL",
+  "signature": "2TGWqFKBBuErzZADk6Rbv2NMpWpwQh6HiYVXELx8cLuYWTF1Z5dp3PofQfjNUyaMh5Uty4sHCik523SdoYkvTJ8L"
+ },
+ "not_a_swap_incoming_sol.json": {
+  "wallet": "DJGTKwa6b6h7wJW7XpyKLHyn51CSMo7G6iA788BYjAgL",
+  "signature": "5x55caDksJMSnC8KhiQpVTxnSNFdHDG3EWDWb2P1jiR1z51aeTkzaaMpC37RVUSqXhUAEoZRJiNTioLm7H8bVvHD"
+ },
+ "v1_tx_large_sol_to_usdc_gasless.json": {
+  "wallet": "6C69rtxJygBbYT9LNJgNxnhteYrj5LJp1qj6G6uU9R2y",
+  "signature": "kzDZ6ntFfZ4aDEyvEvWcX8mcaj9JSEGZdFdSDpcJhfYH1abHXiBKRg5DrYGyPDyHhCXsqUndPxVka8FyefQeTPf"
+ },
+ "multi_output_not_simple.json": {
+  "wallet": "6C69rtxJygBbYT9LNJgNxnhteYrj5LJp1qj6G6uU9R2y",
+  "signature": "2njg2VPpdQAz9DirVRByGWmihuyQvaG47tRheX7XRN2DPCFv3t5f54tG2afjhgRswg8MaJdCGaDUYBgL29L1ey9j"
+ }
+}

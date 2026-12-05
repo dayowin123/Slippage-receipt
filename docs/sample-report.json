@@ -1,0 +1,1380 @@
+{
+  "wallet": "DJGTKwa6b6h7wJW7XpyKLHyn51CSMo7G6iA788BYjAgL",
+  "generated_at": "2026-12-05T00:07:56Z",
+  "coingecko_plan": "demo",
+  "rows": [
+    {
+      "signature": "2zq3Cxsx5FGzJiD3TZQ4yJ5dc2kKd9mpJT7JVP3tznms1U8nUZ76X2TftRDC39sqtSgPzjzqoiLsrw5B5NXuzDrQ",
+      "time": 1796428469,
+      "time_utc": "2026-12-04T23:54:29Z",
+      "side": "sell",
+      "token": {
+        "mint": "CJk3yRQmj8pRexM6r2nouTcEDAWw6hPKc48NaMNPpump",
+        "symbol": "CFI"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "CJk3yRQmj8pRexM6r2nouTcEDAWw6hPKc48NaMNPpump",
+        "symbol": "CFI",
+        "amount": 622632.663578
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.012430364
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": null,
+      "slippage": null,
+      "flag": "unpriced",
+      "confidence": null,
+      "notes": [
+        "No minute candle in the 15 minutes before this swap."
+      ],
+      "explorer": "https://solscan.io/tx/2zq3Cxsx5FGzJiD3TZQ4yJ5dc2kKd9mpJT7JVP3tznms1U8nUZ76X2TftRDC39sqtSgPzjzqoiLsrw5B5NXuzDrQ"
+    },
+    {
+      "signature": "5acFJPF2ynkZh76ZTc9okABBkqzMHGyvjcy8BL7sPL8EQ2eRkjRTh92icn7E6QZ4RMNtPaGpD84JsVY3GhvHUWEq",
+      "time": 1796428446,
+      "time_utc": "2026-12-04T23:54:06Z",
+      "side": "sell",
+      "token": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "quote": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC"
+      },
+      "sold": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 8.618099898
+      },
+      "bought": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 497.303725
+      },
+      "venues": [
+        "Jupiter",
+        "Orca Whirlpool"
+      ],
+      "network_fee_sol": 0.0,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 57.7340082052273,
+        "candle_ts": 1796428380,
+        "age_s": 6,
+        "minute_low": 57.500133998071,
+        "minute_high": 57.7878624952106,
+        "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+        "pool_name": "SOL / USDC",
+        "dex": "orca",
+        "unit": "USDC per SOL",
+        "candle_utc": "2026-12-04T23:53:00Z",
+        "quote_usd": 0.99994,
+        "quote_usd_source": "CoinGecko /simple/price",
+        "pool_liquidity_usd": 13528951.7729
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 57.704567234757754,
+        "market_price": 57.7340082052273,
+        "price_diff_pct": -0.050994156450891205,
+        "size_usd": 497.5275967775871,
+        "received_usd": 497.27388677650004,
+        "cost_usd": 0.2537100010871245,
+        "cost_pct": 0.050994156450891726
+      },
+      "flag": "ok",
+      "confidence": "normal",
+      "notes": [
+        "Tokens sent to/received from another wallet in the same transaction were added back so only the swap is measured."
+      ],
+      "explorer": "https://solscan.io/tx/5acFJPF2ynkZh76ZTc9okABBkqzMHGyvjcy8BL7sPL8EQ2eRkjRTh92icn7E6QZ4RMNtPaGpD84JsVY3GhvHUWEq",
+      "in_minute_band": true,
+      "forwarded": {
+        "USDC": 487.581218
+      }
+    },
+    {
+      "signature": "5jmLMjkZi6oWN2kY61i42Cefepn7WNVzPzENG1eARkkG5RK7fVnq4zT3m6WJAKUnm6dTrLW92oNBPyYnhrxGh25r",
+      "time": 1796322583,
+      "time_utc": "2026-12-03T18:29:43Z",
+      "side": "buy",
+      "token": {
+        "mint": "CJk3yRQmj8pRexM6r2nouTcEDAWw6hPKc48NaMNPpump",
+        "symbol": "CFI"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.428856711
+      },
+      "bought": {
+        "mint": "CJk3yRQmj8pRexM6r2nouTcEDAWw6hPKc48NaMNPpump",
+        "symbol": "CFI",
+        "amount": 622632.663578
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.00151384,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 6.569430769993109e-07,
+        "candle_ts": 1796322480,
+        "age_s": 43,
+        "minute_low": 5.66540337950283e-07,
+        "minute_high": 7.089750649106039e-07,
+        "pool": "9Fo4zbtuTCwmFzxbooec1g8L7iWjxRD49jhK1H73td7J",
+        "pool_name": "CFI / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per CFI",
+        "candle_utc": "2026-12-03T18:28:00Z",
+        "quote_usd": 66.59252621551339,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 1194.0374
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "buy",
+        "fill_price": 6.88779654661139e-07,
+        "market_price": 6.569430769993109e-07,
+        "price_diff_pct": 4.846169900632273,
+        "size_usd": 28.55865176996635,
+        "received_usd": 27.23862187529859,
+        "cost_usd": 1.3200298946677567,
+        "cost_pct": 4.622171611252194
+      },
+      "flag": "high",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/5jmLMjkZi6oWN2kY61i42Cefepn7WNVzPzENG1eARkkG5RK7fVnq4zT3m6WJAKUnm6dTrLW92oNBPyYnhrxGh25r",
+      "in_minute_band": true
+    },
+    {
+      "signature": "54wX7S8zXL9Na6D3QYw285pSdRqCCDqg1yGCYWt8MoVf4uXvRX4Yc4f5v41EhmKBo4z5mnoNYweUuFaj5UTmRPsZ",
+      "time": 1796322576,
+      "time_utc": "2026-12-03T18:29:36Z",
+      "side": "sell",
+      "token": {
+        "mint": "43zUUxxZXsUdV1W4hjgaX7LnQ7n2D8jDwzYx9kyNwApi",
+        "symbol": "GRINCH"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "43zUUxxZXsUdV1W4hjgaX7LnQ7n2D8jDwzYx9kyNwApi",
+        "symbol": "GRINCH",
+        "amount": 35750.0
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.0133161
+      },
+      "venues": [
+        "Jupiter",
+        "PumpSwap"
+      ],
+      "network_fee_sol": 1.3113e-05,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 3.3071756023434297e-07,
+        "candle_ts": 1796322480,
+        "age_s": 36,
+        "minute_low": 3.2803904587925794e-07,
+        "minute_high": 3.3881836901234e-07,
+        "pool": "6XUZ4UtDqHYZaiHz7CqkugtoyoVHc6EGL8yEHADmMC6k",
+        "pool_name": "GRINCH / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per GRINCH",
+        "candle_utc": "2026-12-03T18:28:00Z",
+        "quote_usd": 66.59252621551339,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 22604.1685
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 3.7247832167832173e-07,
+        "market_price": 3.3071756023434297e-07,
+        "price_diff_pct": 12.627319037545973,
+        "size_usd": 0.787333611344141,
+        "received_usd": 0.8867527383383979,
+        "cost_usd": -0.09941912699425685,
+        "cost_pct": -12.627319037545961
+      },
+      "flag": "better",
+      "confidence": "normal",
+      "notes": [],
+      "explorer": "https://solscan.io/tx/54wX7S8zXL9Na6D3QYw285pSdRqCCDqg1yGCYWt8MoVf4uXvRX4Yc4f5v41EhmKBo4z5mnoNYweUuFaj5UTmRPsZ",
+      "in_minute_band": false
+    },
+    {
+      "signature": "4BHRcBhjeacFam8asu1bvBYTdgDEgQu2oSY2YdcjrTQGKiPWhZXgNPqPLQ4KWeDU4mQqVA7Jgd1dZqhFV7o3jNmh",
+      "time": 1796322569,
+      "time_utc": "2026-12-03T18:29:29Z",
+      "side": "sell",
+      "token": {
+        "mint": "8FbnNQd1op8E2A4118rCJfFUDJEeiqDDdedtG2UGpump",
+        "symbol": "VALVE"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "8FbnNQd1op8E2A4118rCJfFUDJEeiqDDdedtG2UGpump",
+        "symbol": "VALVE",
+        "amount": 11673845.217913
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.417923764
+      },
+      "venues": [
+        "Pump.fun"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 3.7719434128498095e-08,
+        "candle_ts": 1796322480,
+        "age_s": 29,
+        "minute_low": 3.6417921864138295e-08,
+        "minute_high": 3.7719434128498095e-08,
+        "pool": "CtHXoCYvarWAitutwZQBEuYVKFW5hshJGGQ4f5ChFqUU",
+        "pool_name": "VALVE / SOL",
+        "dex": "pump-fun",
+        "unit": "SOL per VALVE",
+        "candle_utc": "2026-12-03T18:28:00Z",
+        "quote_usd": 66.59252621551339,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 1483.7649
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 3.580000901148787e-08,
+        "market_price": 3.7719434128498095e-08,
+        "price_diff_pct": -5.08869011786168,
+        "size_usd": 29.322742721406232,
+        "received_usd": 27.83059921025603,
+        "cost_usd": 1.4921435111502024,
+        "cost_pct": 5.088690117861675
+      },
+      "flag": "high",
+      "confidence": "normal",
+      "notes": [],
+      "explorer": "https://solscan.io/tx/4BHRcBhjeacFam8asu1bvBYTdgDEgQu2oSY2YdcjrTQGKiPWhZXgNPqPLQ4KWeDU4mQqVA7Jgd1dZqhFV7o3jNmh",
+      "in_minute_band": false
+    },
+    {
+      "signature": "48bHbVkANPW99sv6dGr94MRGBT2w7ApW6RviJ3FkXnBRqzDCvKmLw7LKVZgBPd48vk4GXbsAz8LgfRpHE2o3Jm3R",
+      "time": 1796321667,
+      "time_utc": "2026-12-03T18:14:27Z",
+      "side": "buy",
+      "token": {
+        "mint": "8FbnNQd1op8E2A4118rCJfFUDJEeiqDDdedtG2UGpump",
+        "symbol": "VALVE"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.863469966
+      },
+      "bought": {
+        "mint": "8FbnNQd1op8E2A4118rCJfFUDJEeiqDDdedtG2UGpump",
+        "symbol": "VALVE",
+        "amount": 11673845.217913
+      },
+      "venues": [
+        "Pump.fun"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.00151384,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 1.1267772262081098e-07,
+        "candle_ts": 1796321580,
+        "age_s": 27,
+        "minute_low": 6.861097556524289e-08,
+        "minute_high": 1.1267772262081098e-07,
+        "pool": "CtHXoCYvarWAitutwZQBEuYVKFW5hshJGGQ4f5ChFqUU",
+        "pool_name": "VALVE / SOL",
+        "dex": "pump-fun",
+        "unit": "SOL per VALVE",
+        "candle_utc": "2026-12-03T18:13:00Z",
+        "quote_usd": 66.76501951383158,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 1483.7649
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "buy",
+        "fill_price": 7.396619964388799e-08,
+        "market_price": 1.1267772262081098e-07,
+        "price_diff_pct": -34.355968577033686,
+        "size_usd": 57.64958912959749,
+        "received_usd": 87.82152448581658,
+        "cost_usd": -30.171935356219088,
+        "cost_pct": -52.33677431489051
+      },
+      "flag": "excluded",
+      "confidence": "normal",
+      "notes": [
+        "Excluded from totals: the two sides differ by more than 50% at market prices. Usually funds also went to another wallet in this transaction, or the token crashed/pumped inside the minute.",
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/48bHbVkANPW99sv6dGr94MRGBT2w7ApW6RviJ3FkXnBRqzDCvKmLw7LKVZgBPd48vk4GXbsAz8LgfRpHE2o3Jm3R",
+      "in_minute_band": true
+    },
+    {
+      "signature": "5wJbSeWAXm3mdf3okq7mmhQrB14LgL6wvh6hM882sXFqZ5Dw1zuzarpnoVt6RQz9SwvNbiUxpB4STsFCRMGftDf3",
+      "time": 1796321631,
+      "time_utc": "2026-12-03T18:13:51Z",
+      "side": "sell",
+      "token": {
+        "mint": "DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump",
+        "symbol": "SHOEBILL"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump",
+        "symbol": "SHOEBILL",
+        "amount": 3819556.204418
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.513905508
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 1.1557368751113798e-07,
+        "candle_ts": 1796321520,
+        "age_s": 51,
+        "minute_low": 1.04575647049514e-07,
+        "minute_high": 1.39603054620745e-07,
+        "pool": "44gfuFaVFQMaJHExgi3egemjEfY1yQgAvKWwukHAA2kt",
+        "pool_name": "SHOEBILL / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per SHOEBILL",
+        "candle_utc": "2026-12-03T18:12:00Z",
+        "quote_usd": 67.05171721497663,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 1506.9789
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 1.345458688120825e-07,
+        "market_price": 1.1557368751113798e-07,
+        "price_diff_pct": 16.415658018280453,
+        "size_usd": 29.59932313591701,
+        "received_usd": 34.458246797634914,
+        "cost_usd": -4.858923661717903,
+        "cost_pct": -16.415658018280453
+      },
+      "flag": "better",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/5wJbSeWAXm3mdf3okq7mmhQrB14LgL6wvh6hM882sXFqZ5Dw1zuzarpnoVt6RQz9SwvNbiUxpB4STsFCRMGftDf3",
+      "in_minute_band": true
+    },
+    {
+      "signature": "3rzz2FFHv1wa1ZxHoQZKYxiWj6gEU4vrX8evpLb4hvHFrYhVQg84ScmED7KHCqWp8vxzQyrqSi5ZEuDU7mNyLayW",
+      "time": 1796319932,
+      "time_utc": "2026-12-03T17:45:32Z",
+      "side": "buy",
+      "token": {
+        "mint": "DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump",
+        "symbol": "SHOEBILL"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 1.557591841
+      },
+      "bought": {
+        "mint": "DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump",
+        "symbol": "SHOEBILL",
+        "amount": 3819556.204418
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.00151384,
+      "extra_sol": 0.0,
+      "reference": null,
+      "slippage": null,
+      "flag": "unpriced",
+      "confidence": null,
+      "notes": [
+        "No minute candle in the 15 minutes before this swap."
+      ],
+      "explorer": "https://solscan.io/tx/3rzz2FFHv1wa1ZxHoQZKYxiWj6gEU4vrX8evpLb4hvHFrYhVQg84ScmED7KHCqWp8vxzQyrqSi5ZEuDU7mNyLayW"
+    },
+    {
+      "signature": "21F2rwcMzF9vzJFuHktD3eQiQRM8UkrV8eM7CmooCCmRhv4LXJ8QndgRUyVxBqvXLe8iatrGrT9eXQ2vvKtFgLRD",
+      "time": 1796292868,
+      "time_utc": "2026-12-03T10:14:28Z",
+      "side": "sell",
+      "token": {
+        "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+        "symbol": "q/acc"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+        "symbol": "q/acc",
+        "amount": 690363.389517
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 2.200875761
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 3.845924821339799e-06,
+        "candle_ts": 1796292780,
+        "age_s": 28,
+        "minute_low": 2.6624478377290395e-06,
+        "minute_high": 3.845924821339799e-06,
+        "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+        "pool_name": "q/acc / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per q/acc",
+        "candle_utc": "2026-12-03T10:13:00Z",
+        "quote_usd": 65.66378730436641,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 9073.9824
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 3.1879960531218234e-06,
+        "market_price": 3.845924821339799e-06,
+        "price_diff_pct": -17.107166644738886,
+        "size_usd": 174.3429823833705,
+        "received_usd": 144.51783785363955,
+        "cost_usd": 29.825144529730956,
+        "cost_pct": 17.10716664473889
+      },
+      "flag": "high",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/21F2rwcMzF9vzJFuHktD3eQiQRM8UkrV8eM7CmooCCmRhv4LXJ8QndgRUyVxBqvXLe8iatrGrT9eXQ2vvKtFgLRD",
+      "in_minute_band": true
+    },
+    {
+      "signature": "28zV8JjbHagYmy1CNwfYbErj9e7PC6fcVReW1zbBJpAT1ZnVpfZZD4g64dekbv8L32EGHbUFjwxGRb3YGw7BfQ38",
+      "time": 1796291263,
+      "time_utc": "2026-12-03T09:47:43Z",
+      "side": "buy",
+      "token": {
+        "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+        "symbol": "q/acc"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 3.047022608
+      },
+      "bought": {
+        "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+        "symbol": "q/acc",
+        "amount": 690363.389517
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 4.098539567162779e-06,
+        "candle_ts": 1796291160,
+        "age_s": 43,
+        "minute_low": 4.06271081001056e-06,
+        "minute_high": 4.404686561536039e-06,
+        "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+        "pool_name": "q/acc / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per q/acc",
+        "candle_utc": "2026-12-03T09:46:00Z",
+        "quote_usd": 65.70859345986088,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 9073.9824
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "buy",
+        "fill_price": 4.413650338746661e-06,
+        "market_price": 4.098539567162779e-06,
+        "price_diff_pct": 7.688367195684235,
+        "size_usd": 200.21556981207704,
+        "received_usd": 185.9212606021395,
+        "cost_usd": 14.294309209937502,
+        "cost_pct": 7.1394593454216295
+      },
+      "flag": "high",
+      "confidence": "normal",
+      "notes": [],
+      "explorer": "https://solscan.io/tx/28zV8JjbHagYmy1CNwfYbErj9e7PC6fcVReW1zbBJpAT1ZnVpfZZD4g64dekbv8L32EGHbUFjwxGRb3YGw7BfQ38",
+      "in_minute_band": false
+    },
+    {
+      "signature": "3xo2EQhycK8bZhh3FiZDays32o9dpPqXfXbxEj2GUJXYVtrN2JtQm4NnBtD1xpmgZd3geY81TJCiFmtbJrFNpS2i",
+      "time": 1796290915,
+      "time_utc": "2026-12-03T09:41:55Z",
+      "side": "sell",
+      "token": {
+        "mint": "EKVkBdmWB5r8RhnocvX3mUahmtbbyW8smbSDTvZxtK4C",
+        "symbol": "Tail"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "EKVkBdmWB5r8RhnocvX3mUahmtbbyW8smbSDTvZxtK4C",
+        "symbol": "Tail",
+        "amount": 3637873.377497
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.468380467
+      },
+      "venues": [
+        "Pump.fun"
+      ],
+      "network_fee_sol": 9.04e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 1.5375448627209197e-07,
+        "candle_ts": 1796290800,
+        "age_s": 55,
+        "minute_low": 1.28240215521669e-07,
+        "minute_high": 1.5375448627209197e-07,
+        "pool": "3GHyFahvAD9iFxhUyEm15NXv5dwXtLS357N3T3wmMqkZ",
+        "pool_name": "Tail / SOL",
+        "dex": "pump-fun",
+        "unit": "SOL per Tail",
+        "candle_utc": "2026-12-03T09:40:00Z",
+        "quote_usd": 65.67117564235204,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 1290.9506
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 1.287511736657157e-07,
+        "market_price": 1.5375448627209197e-07,
+        "price_diff_pct": -16.261842637963163,
+        "size_usd": 36.73247284725742,
+        "received_usd": 30.759095915803876,
+        "cost_usd": 5.973376931453545,
+        "cost_pct": 16.261842637963156
+      },
+      "flag": "high",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/3xo2EQhycK8bZhh3FiZDays32o9dpPqXfXbxEj2GUJXYVtrN2JtQm4NnBtD1xpmgZd3geY81TJCiFmtbJrFNpS2i",
+      "in_minute_band": true
+    },
+    {
+      "signature": "35o5kZ21wG2KvBRiG3F9UEf6tagtg4BX5QKErLv3BfdTwCLeKwhhPwXSnSgmuYrVmTGDRadc7UrrWxTmku84KBpZ",
+      "time": 1796290858,
+      "time_utc": "2026-12-03T09:40:58Z",
+      "side": "buy",
+      "token": {
+        "mint": "EKVkBdmWB5r8RhnocvX3mUahmtbbyW8smbSDTvZxtK4C",
+        "symbol": "Tail"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.563862484
+      },
+      "bought": {
+        "mint": "EKVkBdmWB5r8RhnocvX3mUahmtbbyW8smbSDTvZxtK4C",
+        "symbol": "Tail",
+        "amount": 3637873.377497
+      },
+      "venues": [
+        "Pump.fun"
+      ],
+      "network_fee_sol": 9.961e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.00151384,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 1.5857519885162797e-07,
+        "candle_ts": 1796290740,
+        "age_s": 58,
+        "minute_low": 1.43588826111697e-07,
+        "minute_high": 1.63587261796041e-07,
+        "pool": "3GHyFahvAD9iFxhUyEm15NXv5dwXtLS357N3T3wmMqkZ",
+        "pool_name": "Tail / SOL",
+        "dex": "pump-fun",
+        "unit": "SOL per Tail",
+        "candle_utc": "2026-12-03T09:39:00Z",
+        "quote_usd": 65.38139220808749,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 1290.9506
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "buy",
+        "fill_price": 1.5499783128459507e-07,
+        "market_price": 1.5857519885162797e-07,
+        "price_diff_pct": -2.25594392625047,
+        "size_usd": 36.86611421783046,
+        "received_usd": 37.7169883251155,
+        "cost_usd": -0.8508741072850434,
+        "cost_pct": -2.308011368536135
+      },
+      "flag": "better",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/35o5kZ21wG2KvBRiG3F9UEf6tagtg4BX5QKErLv3BfdTwCLeKwhhPwXSnSgmuYrVmTGDRadc7UrrWxTmku84KBpZ",
+      "in_minute_band": true
+    },
+    {
+      "signature": "62RahTpZc1GQ6H6KkYc1J6QadzxGAr6FHEvGtPZfNUAqboNqjcaCegju2fDyXmAtxDtcJNPFMuLMRq3g7qxjWS9m",
+      "time": 1796289226,
+      "time_utc": "2026-12-03T09:13:46Z",
+      "side": "sell",
+      "token": {
+        "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+        "symbol": "q/acc"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+        "symbol": "q/acc",
+        "amount": 938656.516621
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 3.667216021
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 3.6479534211649393e-06,
+        "candle_ts": 1796289120,
+        "age_s": 46,
+        "minute_low": 3.5584809720560896e-06,
+        "minute_high": 4.10204782310405e-06,
+        "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+        "pool_name": "q/acc / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per q/acc",
+        "candle_utc": "2026-12-03T09:12:00Z",
+        "quote_usd": 66.77703185025024,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 9073.9824
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 3.906877495722652e-06,
+        "market_price": 3.6479534211649393e-06,
+        "price_diff_pct": 7.097790039079717,
+        "size_usd": 228.6562598039668,
+        "received_usd": 244.88580103606498,
+        "cost_usd": -16.22954123209816,
+        "cost_pct": -7.097790039079702
+      },
+      "flag": "better",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/62RahTpZc1GQ6H6KkYc1J6QadzxGAr6FHEvGtPZfNUAqboNqjcaCegju2fDyXmAtxDtcJNPFMuLMRq3g7qxjWS9m",
+      "in_minute_band": true
+    },
+    {
+      "signature": "3QcQ6zfspW6oQFRfaqgJpKjTQH9DNYRFRyhC9AYzALv1EEX4CiGEhkwfynMGBYfbp81udzawogDhAdoMPX5Y6C8r",
+      "time": 1796287697,
+      "time_utc": "2026-12-03T08:48:17Z",
+      "side": "buy",
+      "token": {
+        "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+        "symbol": "q/acc"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 2.119502985
+      },
+      "bought": {
+        "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+        "symbol": "q/acc",
+        "amount": 938656.516621
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.00151384,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 2.01624205667208e-06,
+        "candle_ts": 1796287620,
+        "age_s": 17,
+        "minute_low": 2.01624205667208e-06,
+        "minute_high": 2.51132334414429e-06,
+        "pool": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+        "pool_name": "q/acc / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per q/acc",
+        "candle_utc": "2026-12-03T08:47:00Z",
+        "quote_usd": 66.89084576759655,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 9073.9824
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "buy",
+        "fill_price": 2.258017653390232e-06,
+        "market_price": 2.01624205667208e-06,
+        "price_diff_pct": 11.99139735817317,
+        "size_usd": 141.7753472735955,
+        "received_usd": 126.59485515674626,
+        "cost_usd": 15.180492116849232,
+        "cost_pct": 10.707427214093993
+      },
+      "flag": "high",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/3QcQ6zfspW6oQFRfaqgJpKjTQH9DNYRFRyhC9AYzALv1EEX4CiGEhkwfynMGBYfbp81udzawogDhAdoMPX5Y6C8r",
+      "in_minute_band": true
+    },
+    {
+      "signature": "4JKe81hjbTqE62MUdi1vkdLmbhXsrkiCbLS7VyLpXXBDYKd4AZJtFrX5aNxS3UKWBaS5z6cX8ebYFSn3jTAHVDbh",
+      "time": 1796273472,
+      "time_utc": "2026-12-03T04:51:12Z",
+      "side": "sell",
+      "token": {
+        "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+        "symbol": "TSLAx"
+      },
+      "quote": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC"
+      },
+      "sold": {
+        "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+        "symbol": "TSLAx",
+        "amount": 5.41e-06
+      },
+      "bought": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 1e-06
+      },
+      "venues": [
+        "Orca Whirlpool",
+        "PumpSwap"
+      ],
+      "network_fee_sol": 5.62e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 426.322338086092,
+        "candle_ts": 1796272980,
+        "age_s": 432,
+        "minute_low": null,
+        "minute_high": null,
+        "pool": "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
+        "pool_name": "TSLAx / USDC",
+        "dex": "raydium-clmm",
+        "unit": "USDC per TSLAx",
+        "candle_utc": "2026-12-03T04:43:00Z",
+        "quote_usd": 0.99994,
+        "quote_usd_source": "CoinGecko /simple/price",
+        "pool_liquidity_usd": 2000476.9903
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 0.18484288354898337,
+        "market_price": 426.322338086092,
+        "price_diff_pct": -99.95664245876048,
+        "size_usd": 0.002306265464814815,
+        "received_usd": 9.9994e-07,
+        "cost_usd": 0.002305265524814815,
+        "cost_pct": 99.95664245876047
+      },
+      "flag": "dust",
+      "confidence": null,
+      "notes": [
+        "Dust-sized swap (under $0.05); not counted in totals.",
+        "Tokens sent to/received from another wallet in the same transaction were added back so only the swap is measured."
+      ],
+      "explorer": "https://solscan.io/tx/4JKe81hjbTqE62MUdi1vkdLmbhXsrkiCbLS7VyLpXXBDYKd4AZJtFrX5aNxS3UKWBaS5z6cX8ebYFSn3jTAHVDbh",
+      "in_minute_band": null,
+      "forwarded": {
+        "USDC": 1e-06
+      }
+    },
+    {
+      "signature": "5tKb6dcFALo4tEPL3p7XvgMDHERH5Nu5eioKgNZ2SV7y4GUWsSip7YYwGcgmMAwoqmzrPTQdvofwUdj3yT1DpwQ",
+      "time": 1796273457,
+      "time_utc": "2026-12-03T04:50:57Z",
+      "side": "sell",
+      "token": {
+        "mint": "CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump",
+        "symbol": "snowfall"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump",
+        "symbol": "snowfall",
+        "amount": 394337.895908
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.008582652
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": null,
+      "slippage": null,
+      "flag": "unpriced",
+      "confidence": null,
+      "notes": [
+        "No minute candle in the 15 minutes before this swap."
+      ],
+      "explorer": "https://solscan.io/tx/5tKb6dcFALo4tEPL3p7XvgMDHERH5Nu5eioKgNZ2SV7y4GUWsSip7YYwGcgmMAwoqmzrPTQdvofwUdj3yT1DpwQ"
+    },
+    {
+      "signature": "2REnAv4TS8q6H7USoRKLGtFfhQCtw9JQcpUNBd2axjzSJCmUaXFS8MqDk6QWCE5Tu3Q6zHWi3K9sXfyHcdrkj2eY",
+      "time": 1796273447,
+      "time_utc": "2026-12-03T04:50:47Z",
+      "side": "sell",
+      "token": {
+        "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+        "symbol": "SPCXx"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+        "symbol": "SPCXx",
+        "amount": 0.14318519
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.283954513
+      },
+      "venues": [
+        "Jupiter",
+        "Orca Whirlpool"
+      ],
+      "network_fee_sol": 5.415e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 141.143586675585,
+        "candle_ts": 1796273340,
+        "age_s": 47,
+        "minute_low": 138.89258595011898,
+        "minute_high": 141.143660629989,
+        "pool": "AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq",
+        "pool_name": "SPCXx / USDC",
+        "dex": "raydium-clmm",
+        "unit": "USD",
+        "candle_utc": "2026-12-03T04:49:00Z",
+        "leg_prices_usd": {
+          "SPCXx": 141.13511806038446,
+          "SOL": 70.7699247313929
+        },
+        "leg_sources": {
+          "SPCXx": "minute close vs USDC",
+          "SOL": "SOL/USDC minute close"
+        },
+        "pool_liquidity_usd": 1192159.1336
+      },
+      "slippage": {
+        "method": "usd",
+        "side": "sell",
+        "fill_price": 140.3457963225759,
+        "market_price": 141.13511806038446,
+        "price_diff_pct": -0.5592667145188157,
+        "size_usd": 20.20845869514858,
+        "received_usd": 20.09543951214933,
+        "cost_usd": 0.11301918299924907,
+        "cost_pct": 0.559266714518814
+      },
+      "flag": "ok",
+      "confidence": "normal",
+      "notes": [
+        "USD method: legs priced separately (noisier than the direct method)."
+      ],
+      "explorer": "https://solscan.io/tx/2REnAv4TS8q6H7USoRKLGtFfhQCtw9JQcpUNBd2axjzSJCmUaXFS8MqDk6QWCE5Tu3Q6zHWi3K9sXfyHcdrkj2eY"
+    },
+    {
+      "signature": "YWcttqhbFrHPeR5NM8NGPpbXdkBaX82a3h8AJRvaGHR5DVGKtTa7bLa5jU66MhwRHvrK1fsnWGQDgRh1hFKNdfp",
+      "time": 1796273381,
+      "time_utc": "2026-12-03T04:49:41Z",
+      "side": "sell",
+      "token": {
+        "mint": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+        "symbol": "PQC"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+        "symbol": "PQC",
+        "amount": 256588.190558
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.928192344
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 2.70765199191071e-06,
+        "candle_ts": 1796273280,
+        "age_s": 41,
+        "minute_low": 2.70364533345724e-06,
+        "minute_high": 3.88516784713897e-06,
+        "pool": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+        "pool_name": "PQC / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per PQC",
+        "candle_utc": "2026-12-03T04:48:00Z",
+        "quote_usd": 70.68397733980451,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 11949.0043
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 3.6174398439050078e-06,
+        "market_price": 2.70765199191071e-06,
+        "price_diff_pct": 33.60061982530804,
+        "size_usd": 49.10780106863532,
+        "received_usd": 65.60832661027604,
+        "cost_usd": -16.500525541640712,
+        "cost_pct": -33.60061982530804
+      },
+      "flag": "better",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/YWcttqhbFrHPeR5NM8NGPpbXdkBaX82a3h8AJRvaGHR5DVGKtTa7bLa5jU66MhwRHvrK1fsnWGQDgRh1hFKNdfp",
+      "in_minute_band": true
+    },
+    {
+      "signature": "5X1F4ZysKX2zNMeahwmvatA2bifbqSiNVuromZW85RpLx3hHY5rhqf1hgWsorzLtXE4VmzxrTVPT1XKiZeop8gxF",
+      "time": 1796272883,
+      "time_utc": "2026-12-03T04:41:23Z",
+      "side": "buy",
+      "token": {
+        "mint": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+        "symbol": "PQC"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 0.705564423
+      },
+      "bought": {
+        "mint": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+        "symbol": "PQC",
+        "amount": 256588.190558
+      },
+      "venues": [
+        "PumpSwap"
+      ],
+      "network_fee_sol": 9.04e-06,
+      "tip_sol": 0.0,
+      "rent_sol": 0.00151384,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 2.4192244245042795e-06,
+        "candle_ts": 1796272800,
+        "age_s": 23,
+        "minute_low": 2.32617293805681e-06,
+        "minute_high": 2.8219503599191598e-06,
+        "pool": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+        "pool_name": "PQC / SOL",
+        "dex": "pumpswap",
+        "unit": "SOL per PQC",
+        "candle_utc": "2026-12-03T04:40:00Z",
+        "quote_usd": 70.90460267925386,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 11949.0043
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "buy",
+        "fill_price": 2.7497930495772835e-06,
+        "market_price": 2.4192244245042795e-06,
+        "price_diff_pct": 13.664239734217315,
+        "size_usd": 50.027765077432,
+        "received_usd": 44.013636297935584,
+        "cost_usd": 6.014128779496414,
+        "cost_pct": 12.021581955915604
+      },
+      "flag": "high",
+      "confidence": "normal",
+      "notes": [
+        "Fill is inside that minute's price range: part of this may be market movement."
+      ],
+      "explorer": "https://solscan.io/tx/5X1F4ZysKX2zNMeahwmvatA2bifbqSiNVuromZW85RpLx3hHY5rhqf1hgWsorzLtXE4VmzxrTVPT1XKiZeop8gxF",
+      "in_minute_band": true
+    },
+    {
+      "signature": "123nDTsEQA4hEhUh2MDnyn5AfQCNo3VHQCHUdFVGRKPi846sMgjcq7V8Y6q7xKJmNc9UWExAaaNf17dhLFW5HYyV",
+      "time": 1796259268,
+      "time_utc": "2026-12-03T00:54:28Z",
+      "side": "sell",
+      "token": {
+        "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+        "symbol": "TERMINUS"
+      },
+      "quote": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL"
+      },
+      "sold": {
+        "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+        "symbol": "TERMINUS",
+        "amount": 1532354.639989
+      },
+      "bought": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 5.935672389
+      },
+      "venues": [
+        "Jupiter",
+        "Raydium CPMM",
+        "Orca Whirlpool",
+        "Meteora DLMM"
+      ],
+      "network_fee_sol": 1.6975e-05,
+      "tip_sol": 0.0,
+      "rent_sol": 0.0,
+      "extra_sol": 0.0,
+      "reference": {
+        "price": 3.964978667298019e-06,
+        "candle_ts": 1796259120,
+        "age_s": 88,
+        "minute_low": 3.9021878642923e-06,
+        "minute_high": 3.964978667298019e-06,
+        "pool": "83ZnpQF3hzQ6wY12dtUzgV5cPHrWgdwF4Yi33fQmhagi",
+        "pool_name": "TERMINUS / SOL",
+        "dex": "meteora",
+        "unit": "SOL per TERMINUS",
+        "candle_utc": "2026-12-03T00:52:00Z",
+        "quote_usd": 70.89506237013954,
+        "quote_usd_source": "SOL/USDC minute close",
+        "pool_liquidity_usd": 341.1415
+      },
+      "slippage": {
+        "method": "direct",
+        "side": "sell",
+        "fill_price": 3.873563099624646e-06,
+        "market_price": 3.964978667298019e-06,
+        "price_diff_pct": -2.305575271497476,
+        "size_usd": 430.74092037116844,
+        "received_usd": 420.80986422687016,
+        "cost_usd": 9.931056144298305,
+        "cost_pct": 2.305575271497479
+      },
+      "flag": "watch",
+      "confidence": "normal",
+      "notes": [],
+      "explorer": "https://solscan.io/tx/123nDTsEQA4hEhUh2MDnyn5AfQCNo3VHQCHUdFVGRKPi846sMgjcq7V8Y6q7xKJmNc9UWExAaaNf17dhLFW5HYyV",
+      "in_minute_band": false
+    }
+  ],
+  "summary": {
+    "swaps_found": 20,
+    "swaps_priced": 15,
+    "volume_usd": 1954.469339566703,
+    "hidden_cost_usd": 45.85812663193421,
+    "hidden_cost_gross_usd": 84.39741030167029,
+    "avg_slippage_pct_weighted": 2.3463211063776908,
+    "avg_slippage_pct_simple": 0.2543184920642691,
+    "median_slippage_pct": 2.305575271497479,
+    "worst_swap_signature": "21F2rwcMzF9vzJFuHktD3eQiQRM8UkrV8eM7CmooCCmRhv4LXJ8QndgRUyVxBqvXLe8iatrGrT9eXQ2vvKtFgLRD",
+    "worst_swap_cost_usd": 29.825144529730956,
+    "worst_pct_signature": "21F2rwcMzF9vzJFuHktD3eQiQRM8UkrV8eM7CmooCCmRhv4LXJ8QndgRUyVxBqvXLe8iatrGrT9eXQ2vvKtFgLRD",
+    "worst_pct": 17.10716664473889,
+    "flags": {
+      "high": 7,
+      "watch": 1,
+      "ok": 2,
+      "better": 5,
+      "unpriced": 3,
+      "excluded": 1,
+      "dust": 1
+    },
+    "network_costs_sol": 0.000177164,
+    "network_costs_usd_approx": 0.011797798314445215,
+    "side_costs_sol": 0.0
+  },
+  "tips": [
+    "Across 15 priced swaps worth $1,954, the hidden cost was $45.86 (2.35% of the value you traded).",
+    "Worst fill: sell q/acc for $174.34 cost 17.11% ($29.83). Its deepest CoinGecko pool holds $9,074 today, so this trade was 1.92% of that (liquidity at trade time may have been different).",
+    "Route matters: swaps via Pump.fun cost 6.43% on average (3 swaps) vs 0.07% via Jupiter \u2192 Orca Whirlpool (2 swaps).",
+    "Size matters: trades $100-$1k cost 3.18% on average vs -2.63% for trades under $100 (negative = filled better than the reference on average).",
+    "q/acc was your most expensive token to trade: 5.78% average hidden cost over 4 swaps. On thin tokens, a lower max-slippage setting, a limit order, or splitting the order usually narrows this.",
+    "10 swaps were larger than 1% of the liquidity in the token's deepest pool (as CoinGecko shows it today). Price impact grows quickly past that point.",
+    "5 swaps filled better than the reference. That is usually the price moving within the minute (the reference is the previous minute's close), not an edge, and it is netted into the total.",
+    "Separately, network fees and Jito tips came to 0.00018 SOL (about $0.0118). These are not in the slippage numbers.",
+    "1 transaction is shown but left out of the totals because the two sides differ by more than 50% at market prices (funds also moved elsewhere, or a price broke)."
+  ],
+  "method": [
+    "Swaps: the wallet's own balance changes in each successful transaction (Solana RPC getTransaction, jsonParsed). Exactly one asset down and one asset up = a swap. SOL and wrapped SOL count as one asset.",
+    "Not counted as slippage (shown separately): the network fee, Jito tips, rent for token accounts, and small SOL side-payments on token-for-token swaps. Fees a trading bot, front-end or relayer takes inside the swap ARE counted, because they are part of what the trade cost. A payment to another wallet in the same transaction (more than 5% of the leg, e.g. 'swap and pay') is added back so only the swap is measured.",
+    "Market price: CoinGecko onchain minute OHLCV (in quote-token terms) of the token's deepest pool against the asset it was traded for (SOL, USDC or USDT); a deeper pool against another of those is used if the direct one holds under 25% of its liquidity. Pools whose price is more than 25% off CoinGecko's token price are ignored (spoofed/broken pools). We use the CLOSE of the last minute candle before the swap's minute, so your own trade is not in the reference. The swap minute's own low-high range is shown as the noise band.",
+    "Hidden cost = market value of what you gave up - market value of what you got. Slippage % = hidden cost / market value given up. Direct method: priced in the quote asset of the pool (no USD conversion noise), then converted to USD. USD method (token-for-token, or no pool against the quote): each leg valued in USD.",
+    "USD values: SOL from the SOL/USDC pool candle in USDC terms x CoinGecko's USDC price; USDC and USDT from CoinGecko /simple/price at report time.",
+    "Flags: >= 3% high, >= 1% watch, <= -1% better than reference (usually price movement within the minute, not luck). Anything beyond +/-50% is shown but excluded from totals (not a plain swap, or a broken price). References older than 15 minutes are not used (swap left unpriced). One-minute candles cannot see moves inside the minute, so treat single swaps under ~0.5% as noise."
+  ],
+  "notes": [],
+  "scan": {
+    "signatures_scanned": 100,
+    "swaps": 20,
+    "skipped": {
+      "not a simple swap": 45
+    },
+    "max_swaps": 20
+  },
+  "pools": {
+    "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": {
+      "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "name": "SOL / USDC",
+      "dex": "orca",
+      "reserve_in_usd": 13528951.7729,
+      "url": "https://www.geckoterminal.com/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+    },
+    "9Fo4zbtuTCwmFzxbooec1g8L7iWjxRD49jhK1H73td7J": {
+      "address": "9Fo4zbtuTCwmFzxbooec1g8L7iWjxRD49jhK1H73td7J",
+      "name": "CFI / SOL",
+      "dex": "pumpswap",
+      "reserve_in_usd": 1194.0374,
+      "url": "https://www.geckoterminal.com/solana/pools/9Fo4zbtuTCwmFzxbooec1g8L7iWjxRD49jhK1H73td7J"
+    },
+    "6XUZ4UtDqHYZaiHz7CqkugtoyoVHc6EGL8yEHADmMC6k": {
+      "address": "6XUZ4UtDqHYZaiHz7CqkugtoyoVHc6EGL8yEHADmMC6k",
+      "name": "GRINCH / SOL",
+      "dex": "pumpswap",
+      "reserve_in_usd": 22604.1685,
+      "url": "https://www.geckoterminal.com/solana/pools/6XUZ4UtDqHYZaiHz7CqkugtoyoVHc6EGL8yEHADmMC6k"
+    },
+    "CtHXoCYvarWAitutwZQBEuYVKFW5hshJGGQ4f5ChFqUU": {
+      "address": "CtHXoCYvarWAitutwZQBEuYVKFW5hshJGGQ4f5ChFqUU",
+      "name": "VALVE / SOL",
+      "dex": "pump-fun",
+      "reserve_in_usd": 1483.7649,
+      "url": "https://www.geckoterminal.com/solana/pools/CtHXoCYvarWAitutwZQBEuYVKFW5hshJGGQ4f5ChFqUU"
+    },
+    "44gfuFaVFQMaJHExgi3egemjEfY1yQgAvKWwukHAA2kt": {
+      "address": "44gfuFaVFQMaJHExgi3egemjEfY1yQgAvKWwukHAA2kt",
+      "name": "SHOEBILL / SOL",
+      "dex": "pumpswap",
+      "reserve_in_usd": 1506.9789,
+      "url": "https://www.geckoterminal.com/solana/pools/44gfuFaVFQMaJHExgi3egemjEfY1yQgAvKWwukHAA2kt"
+    },
+    "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW": {
+      "address": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+      "name": "q/acc / SOL",
+      "dex": "pumpswap",
+      "reserve_in_usd": 9073.9824,
+      "url": "https://www.geckoterminal.com/solana/pools/2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW"
+    },
+    "3GHyFahvAD9iFxhUyEm15NXv5dwXtLS357N3T3wmMqkZ": {
+      "address": "3GHyFahvAD9iFxhUyEm15NXv5dwXtLS357N3T3wmMqkZ",
+      "name": "Tail / SOL",
+      "dex": "pump-fun",
+      "reserve_in_usd": 1290.9506,
+      "url": "https://www.geckoterminal.com/solana/pools/3GHyFahvAD9iFxhUyEm15NXv5dwXtLS357N3T3wmMqkZ"
+    },
+    "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF": {
+      "address": "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
+      "name": "TSLAx / USDC",
+      "dex": "raydium-clmm",
+      "reserve_in_usd": 2000476.9903,
+      "url": "https://www.geckoterminal.com/solana/pools/8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF"
+    },
+    "JARMoDPUDzLQ22eXcv5TZ9kvfugjPKR2tfM25aTMeFYR": {
+      "address": "JARMoDPUDzLQ22eXcv5TZ9kvfugjPKR2tfM25aTMeFYR",
+      "name": "snowfall / SOL",
+      "dex": "pumpswap",
+      "reserve_in_usd": 1286.2246,
+      "url": "https://www.geckoterminal.com/solana/pools/JARMoDPUDzLQ22eXcv5TZ9kvfugjPKR2tfM25aTMeFYR"
+    },
+    "AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq": {
+      "address": "AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq",
+      "name": "SPCXx / USDC",
+      "dex": "raydium-clmm",
+      "reserve_in_usd": 1192159.1336,
+      "url": "https://www.geckoterminal.com/solana/pools/AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq"
+    },
+    "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm": {
+      "address": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+      "name": "PQC / SOL",
+      "dex": "pumpswap",
+      "reserve_in_usd": 11949.0043,
+      "url": "https://www.geckoterminal.com/solana/pools/ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm"
+    },
+    "83ZnpQF3hzQ6wY12dtUzgV5cPHrWgdwF4Yi33fQmhagi": {
+      "address": "83ZnpQF3hzQ6wY12dtUzgV5cPHrWgdwF4Yi33fQmhagi",
+      "name": "TERMINUS / SOL",
+      "dex": "meteora",
+      "reserve_in_usd": 341.1415,
+      "url": "https://www.geckoterminal.com/solana/pools/83ZnpQF3hzQ6wY12dtUzgV5cPHrWgdwF4Yi33fQmhagi"
+    }
+  },
+  "usage": {
+    "coingecko_calls": 29,
+    "solana_rpc_calls": 1,
+    "seconds": 64.5,
+    "coingecko_endpoints": {
+      "/onchain/networks/solana/tokens/multi/{addresses}": 1,
+      "/simple/price": 1,
+      "/onchain/networks/solana/tokens/{address}/pools": 12,
+      "/onchain/networks/solana/pools/{pool}/ohlcv/minute": 14,
+      "/onchain/networks/solana/pools/{pool}/trades": 1
+    }
+  },
+  "attribution": {
+    "text": "Data by CoinGecko",
+    "url": "https://www.coingecko.com"
+  }
+}

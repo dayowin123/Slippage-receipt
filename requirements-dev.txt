@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8
+playwright>=1.44  # only for docs/screenshots (scripts/screenshots.py)
